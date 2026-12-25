@@ -24,20 +24,20 @@ Data is kept in memory, so it is lost when the program stops.
 ## Screenshots
 
 ### Add Student
-![Add student](add)
+![Add student](add.jpeg)
 
 ### List Students
-![List students](list)
+![List students](list.jpeg)
 
 ### Search Student
-![Search student](search)
+![Search student](search.jpeg)
 
 ### Update Student
-![Update student](update)
+![Update student](update.jpeg)
 
 ### Delete Student
-![Delete student](delete)
+![Delete student](delete.jpeg)
 
 ### Exit Student
-![Exit student](exit)
+![Exit student](exit.jpeg)
 
